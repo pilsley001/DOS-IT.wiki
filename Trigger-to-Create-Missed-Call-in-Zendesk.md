@@ -1,1 +1,1 @@
-This will show how to setup a missed call trigger
+A Ticket with Zendesk now gets created automatically when a call is missed through Planet Number.
