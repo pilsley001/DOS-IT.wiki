@@ -66,5 +66,31 @@ Column Name|Comment|
 |End Timestamp|Sate and Time|
 ***
 
+Against each call there is a `+` sign, by clicking on this  it will give you the ability to see the finite details of every call from beginning to end, including every `life event` of the call. Listed below is an explanation of each event that you might see in a breakdown of a call in Cradle to Grave.  
+
+![](https://github.com/Team-Zeus/dosIT/blob/master/wikiimages/CallDetails.PNG)
+***
+# Meaning of Terminology of which you might see
+
+**Auto Attendant** - Typically the initial event is when an inbound call is presented, an event where the caller is listening to and interacting with the initial message. For example, an initial message would play telling the caller `press sales press 1. For support press 2. . . .`  
+
+**Queue** - When an inbound call comes into a hunt group and no agents are available to answer the call, the call will enter a queue for that hunt group, if enabled. The event represents the caller waiting to be answered by an available agent.  
+
+**Overflow** - When a call comes into a hunt group and no agents are available, you can configure your phone system to redirect the call to a different hunt group. This will display as an overflow event.  
+
+**Ringing** - An event where the agent's phone is ringing.  
+
+**Talking** - An event where the agent is talking to an external party or another agent.  
+
+**Hold** - An event where the caller is placed in a hold state. The agent that placed the caller on hold is the only agent that will be able to take the caller off hold.  
+
+**Park** - A park event is similar to a hold event, except callers on park can be picked up by other agents.
+
+**Calling Drop** - Calling drop signifies that the caller was the first to hang up on the call.  
+
+**Receiving Drop** - Receiving drop signifies that the receiver of the call was the first to hang up.  
+
+**Voicemail** - An event where the caller is in the voicemail box. Most of this time will be spent leaving a message, but any other action that can be taken within the voicemail box will also be counted here.
+
 
 
