@@ -1,5 +1,10 @@
 # Cradle to Grave
 
+***
+This routine should assist in helping you to understand how Chronical handles calls
+***
+# Introduction
+
 Chronicall logs detailed information about every call that enters or leaves the phone network. Cradle to Grave is an intuitive and simple way to view this information. It shows you exactly what happened to any call on your system from beginning to end.
 
 Cradle to Grave reporting means that you can expand each and every call to view its ringing, talking, queue, hold, and transfer events, as well as each agent, hunt group, and external party involved at each step along the way. You can sort, search, filter, and rearrange the tabular data or export it directly to a spreadsheet program for further analysis  
@@ -70,13 +75,13 @@ Against each call there is a `+` sign, by clicking on this  it will give you the
 
 ![](https://github.com/Team-Zeus/dosIT/blob/master/wikiimages/CallDetails.PNG)
 ***
-# Meaning of Terminology of which you might see
+# Meaning of Terminology of which you might see on an Inbound or Outbound Call
 
-**Auto Attendant** - Typically the initial event is when an inbound call is presented, an event where the caller is listening to and interacting with the initial message. For example, an initial message would play telling the caller `press sales press 1. For support press 2. . . .`  
+**Auto Attendant** - Typically the initial event is when an inbound call is presented, an event where the caller is listening to and interacting with the initial message. For example, an initial message could play telling the caller ` press 1 for Sales. or press 2 for Support`  
 
 **Queue** - When an inbound call comes into a hunt group and no agents are available to answer the call, the call will enter a queue for that hunt group, if enabled. The event represents the caller waiting to be answered by an available agent.  
 
-**Overflow** - When a call comes into a hunt group and no agents are available, you can configure your phone system to redirect the call to a different hunt group. This will display as an overflow event.  
+**Overflow** - When a call comes into a hunt group and no agents are available, and if configured will redirect the call to a different hunt group.  
 
 **Ringing** - An event where the agent's phone is ringing.  
 
@@ -91,6 +96,7 @@ Against each call there is a `+` sign, by clicking on this  it will give you the
 **Receiving Drop** - Receiving drop signifies that the receiver of the call was the first to hang up.  
 
 **Voicemail** - An event where the caller is in the voicemail box. Most of this time will be spent leaving a message, but any other action that can be taken within the voicemail box will also be counted here.
+***
 
 
 
