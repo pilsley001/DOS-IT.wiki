@@ -4,4 +4,4 @@ Welcome to the DOS-IT wiki!
 
 [test](https://github.com/Team-Zeus/dosIT/blob/master/wikiimages/StockItem.xls)
 
-[123](https://github.com/Team-Zeus/dosIT/blob/master/wikiimages/Stock%20item.csv)
+[123](https://github.com/Team-Zeus/dosIT/blob/master/wikiimages/Stock%20Item.csv)
